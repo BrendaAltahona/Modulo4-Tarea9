@@ -1,0 +1,9 @@
+Es importante que las plataformas tecnológicas funcionen de manera 
+estable y segura porque muchas comunidades dependen de ellas para 
+comunicarse, compartir información y realizar actividades importantes. 
+Si un servidor falla constantemente o presenta vulnerabilidades, los 
+usuarios pueden perder acceso a la información o sufrir robo de datos. 
+La estabilidad permite que el sistema esté disponible cuando se necesita. 
+La seguridad protege la información sensible y evita accesos no 
+autorizados. Mantener servidores confiables genera confianza en los 
+usuarios y garantiza un mejor funcionamiento de los servicios digitales.
